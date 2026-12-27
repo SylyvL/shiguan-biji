@@ -4,7 +4,7 @@
 
 ## 在线访问
 
-部署完成后补充。
+https://sylyvl.github.io/shiguan-biji/
 
 ## 功能
 
